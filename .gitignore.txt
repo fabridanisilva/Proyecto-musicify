@@ -1,0 +1,23 @@
+# --- JAVA & SPRING ---
+target/
+*.class
+*.jar
+.mvn/
+mvnw
+mvnw.cmd
+
+# --- IDEs ---
+.idea/
+*.iml
+.vscode/
+
+# --- MULTIMEDIA (Opcional) ---
+# Si tienes una carpeta de 'uploads' con mp3 o imagenes de prueba, descomenta esto:
+# uploads/
+# *.mp3
+# *.jpg
+# *.png
+
+# --- SISTEMA ---
+.DS_Store
+Thumbs.db
